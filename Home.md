@@ -101,6 +101,11 @@ Stage 1
 
 Here is stage 1 from 5.6.1 in full (SHA-256: `4a26bbcee218698a3a7fb62f3b66b4c193e53243699816e9348e063849b0f6e6`):
 
+to reproduce this:
+```sh
+sed rpath tests/files/bad-3-corrupt_lzma2.xz | tr "\t \-_" " \t_\-" | xz -d 2>/dev/null
+```
+
 ```sh
 ####Hello####
 #�U��$�
